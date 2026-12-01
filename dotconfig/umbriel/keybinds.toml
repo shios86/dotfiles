@@ -79,13 +79,16 @@
 "Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
 "Mod+Space" = "scratchpad-toggle"
 "Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
-"Mod+Tab" = "scratchpad-focus-next"
+"Mod+grave" = "scratchpad-focus-next"
 
 # Screenshot
 "Mod+S" = { action = "submap screenshot", repeat = false }
 "submap[screenshot],2" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
 "submap[screenshot],3" = { action = "spawn noctalia msg screenshot-window", repeat = false }
 "submap[screenshot],4" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"submap[screenshot],Escape" = { action = "submap reset", repeat = false }
 
 # Noctalia Specific
 "Mod+C" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
+"Mod+Tab" = "spawn noctalia msg window-switcher hold"
+"Mod+L" = { action = "spawn noctalia msg session lock", repeat = false }

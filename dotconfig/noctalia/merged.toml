@@ -12,6 +12,14 @@ minimum_brightness = 0.04999999888241291
 scheduled_day_brightness = 0.24999999441206455
 scheduled_night_brightness = 0.04999999888241291
 
+[calendar]
+enabled = true
+
+    [calendar.account.local_calendar]
+    color = "secondary"
+    path = "/home/shios86/.local/share/calendars"
+    type = "vdir"
+
 [desktop_widgets]
 schema_version = 2
 widget_order = [
@@ -33,7 +41,7 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000001]
     box_height = 240.0
     box_width = 224.0
-    cx = 2004.1112060546875
+    cx = 2004.111328125
     cy = 222.24433898925781
     output = "eDP-1"
     placement_height = 1504.0
@@ -49,7 +57,7 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000002]
     box_height = 0.0
     box_width = 0.0
-    cx = 1996.9615478515625
+    cx = 1996.961669921875
     cy = 590.26776123046875
     output = "eDP-1"
     placement_height = 1504.0
@@ -64,7 +72,7 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000004]
     box_height = 256.0
     box_width = 368.0
-    cx = 1981.5623779296875
+    cx = 1981.5625
     cy = 1209.6912841796875
     output = "eDP-1"
     placement_height = 1504.0
@@ -93,7 +101,7 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000006]
     box_height = 144.0
     box_width = 304.0
-    cx = 1996.9615478515625
+    cx = 1996.961669921875
     cy = 945.638671875
     output = "eDP-1"
     placement_height = 1504.0
@@ -109,7 +117,7 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000007]
     box_height = 128.0
     box_width = 256.0
-    cx = 248.03903198242188
+    cx = 248.03904724121094
     cy = 250.29991149902344
     output = "eDP-1"
     placement_height = 1504.0
@@ -127,7 +135,7 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-000000000000000a]
     box_height = 128.0
     box_width = 256.0
-    cx = 248.03903198242188
+    cx = 248.03904724121094
     cy = 417.53329467773438
     output = "eDP-1"
     placement_height = 1504.0
@@ -145,7 +153,7 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-000000000000000b]
     box_height = 128.0
     box_width = 256.0
-    cx = 248.03903198242188
+    cx = 248.03904724121094
     cy = 586.96710205078125
     output = "eDP-1"
     placement_height = 1504.0
@@ -163,9 +171,42 @@ widget_order = [
 [dock]
 enabled = false
 
-[location]
-latitude = 48.906429000000003
-longitude = 2.4404599999999999
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend", "screen-off-lock" ]
+pre_action_fade_seconds = 2.0
+
+    [idle.behavior.lock]
+    action = "lock"
+    command = ""
+    enabled = true
+    locked_timeout = 0.0
+    resume_command = ""
+    timeout = 600.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    command = ""
+    enabled = false
+    locked_timeout = 0.0
+    resume_command = ""
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    command = ""
+    enabled = false
+    locked_timeout = 0.0
+    resume_command = ""
+    timeout = 660.0
+
+    [idle.behavior.screen-off-lock]
+    action = "screen_off"
+    command = ""
+    enabled = true
+    locked_timeout = 60.0
+    resume_command = ""
+    timeout = 0.0
+
 
 [lockscreen]
 blurred_desktop = true
@@ -176,16 +217,136 @@ monitors = [ "eDP-1" ]
 enabled = true
 schema_version = 2
 widget_order = [
+    "lockscreen-login-box@eDP-1",
     "lockscreen-widget-0000000000000001",
     "lockscreen-widget-0000000000000002",
     "lockscreen-widget-0000000000000003",
-    "lockscreen-widget-0000000000000004"
+    "lockscreen-widget-0000000000000004",
+    "lockscreen-login-box@DP-3",
+    "lockscreen-login-box@WL-1",
+    "lockscreen-login-box@winit"
 ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
     major_interval = 4
     visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-3"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1280.0
+    cy = 1258.0
+    output = "DP-3"
+    placement_height = 1440.0
+    placement_width = 2560.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 556.0
+    cy = 1268.0
+    output = "WL-1"
+    placement_height = 1450.0
+    placement_width = 1112.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 1128.0
+    cy = 752.0
+    output = "eDP-1"
+    placement_height = 1504.0
+    placement_width = 2256.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = false
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@winit"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 556.0
+    cy = 1268.0
+    output = "winit"
+    placement_height = 1450.0
+    placement_width = 1112.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@winit".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
     box_height = 192.0
@@ -266,7 +427,7 @@ password_style = "random"
 polkit_agent = true
 
     [shell.greeter_sync]
-    privilege_command = "echo foot -e pkexec > /tmp/noctalia.log"
+    privilege_command = ""
 
 [theme]
 builtin = "Noctalia"
