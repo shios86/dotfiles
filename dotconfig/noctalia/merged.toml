@@ -52,6 +52,7 @@ widget_order = [
         [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
         background = false
         clock_style = "analog"
+        color = "on_primary_container"
         show_seconds = true
 
     [desktop_widgets.widget.desktop-widget-0000000000000002]
@@ -170,43 +171,6 @@ widget_order = [
 
 [dock]
 enabled = false
-
-[idle]
-behavior_order = [ "lock", "screen-off", "lock-and-suspend", "screen-off-lock" ]
-pre_action_fade_seconds = 2.0
-
-    [idle.behavior.lock]
-    action = "lock"
-    command = ""
-    enabled = true
-    locked_timeout = 0.0
-    resume_command = ""
-    timeout = 600.0
-
-    [idle.behavior.lock-and-suspend]
-    action = "lock_and_suspend"
-    command = ""
-    enabled = false
-    locked_timeout = 0.0
-    resume_command = ""
-    timeout = 900.0
-
-    [idle.behavior.screen-off]
-    action = "screen_off"
-    command = ""
-    enabled = false
-    locked_timeout = 0.0
-    resume_command = ""
-    timeout = 660.0
-
-    [idle.behavior.screen-off-lock]
-    action = "screen_off"
-    command = ""
-    enabled = true
-    locked_timeout = 60.0
-    resume_command = ""
-    timeout = 0.0
-
 
 [lockscreen]
 blurred_desktop = true
@@ -431,10 +395,10 @@ polkit_agent = true
 
 [theme]
 builtin = "Noctalia"
-community_palette = "Oxocarbon"
+community_palette = "Tokyo Night Moon"
 mode = "dark"
-source = "wallpaper"
-wallpaper_scheme = "soft"
+source = "community"
+wallpaper_scheme = "vibrant"
 
     [theme.templates]
     builtin_ids = [ "btop", "foot", "gtk3", "gtk4", "niri", "qt", "umbriel" ]

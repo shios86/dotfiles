@@ -33,5 +33,5 @@ left_handed = false
 # disable_while_typing = true
 # disable_on_external_mouse = true
 scroll_method = "two_finger"
-# click_method = "clickfinger"
+click_method = "clickfinger"
 # tap_button_map = "left_middle_right"
