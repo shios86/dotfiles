@@ -76,17 +76,20 @@
 "Mod+Shift+Page_Down" = "window-move-to-workspace-next"
 
 # Scratchpad
-"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
-"Mod+Space" = "scratchpad-toggle"
-"Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
-"Mod+grave" = "scratchpad-focus-next"
+"Mod+F1" = "scratchpad-toggle"
+"Mod+F2" = "scratchpad-focus-next"
+"Mod+F3" = { action = "window-move-to-scratchpad", repeat = false }
+"Mod+F4" = { action = "window-restore-from-scratchpad", repeat = false }
 
 # Screenshot
-"Mod+S" = { action = "submap screenshot", repeat = false }
-"submap[screenshot],2" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
-"submap[screenshot],3" = { action = "spawn noctalia msg screenshot-window", repeat = false }
-"submap[screenshot],4" = { action = "spawn noctalia msg screenshot-region", repeat = false }
-"submap[screenshot],Escape" = { action = "submap reset", repeat = false }
+"Mod+Shift+2" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
+"Mod+Shift+3" = { action = "spawn noctalia msg screenshot-window", repeat = false }
+"Mod+Shift+4" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+#"Mod+S" = { action = "submap screenshot", repeat = false }
+#"submap[screenshot],Escape" = { action = "submap reset", repeat = false }
+
+# Inputs swap
+"Mod+Space" = "keyboard-layout-next"
 
 # Noctalia Specific
 "Mod+C" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }

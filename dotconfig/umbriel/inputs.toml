@@ -7,6 +7,9 @@
 #
 [input.keyboard]
 numlock_toggle = false
+layout = "us,fr"
+
+
 
 # Focus can follow the pointer across tiled, floating, and pinned windows.
 #
